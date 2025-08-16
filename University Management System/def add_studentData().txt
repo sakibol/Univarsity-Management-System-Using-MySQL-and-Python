@@ -1,0 +1,5 @@
+Student ID : 101,102,...
+Course ID : 201,202,..
+Department ID : 301,302,..
+Enrollment ID : 401,402,..
+Faculty ID : 1001,1002,..
